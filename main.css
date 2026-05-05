@@ -1,0 +1,59 @@
+/*não precisamos criar o reset quando estamos utilizando o bootstrap, pois ele aplica automaticamente*/
+
+body{
+font-family: roboto,sans-serif;
+}
+.navbar{
+    background-color: #f0bc2c; 
+}
+
+#cabecalho .nav .nav-link.active{/*se observarmos a cor laranja não precisou ser aplicada ao texto na proxima seção*/
+background-color: #fff;
+color: #f0bc2c;
+}
+#cabecalho .nav .nav-link,/*através da id cabecalho resolvemos um problema em que o nosso site não estava mostrando
+corretamente os links do nosso submenu do nosso cardapio que fica na parte inferior de nosso site e adiciona-lo aqui resolveu o problema;*/
+.navbar-brand,
+.navbar-brand:hover,
+.nav-cardapio .nav-link.active:hover
+{
+    color:#fff
+}
+
+.navbar-toggler{
+    background-color: #ffeae6;
+}
+.section-title{
+        font-family:pacifico,Arial, Helvetica, sans-serif;
+}
+#sobre-o-restaurante, #cardapio{
+    background-color: #ffeae6;
+}
+.text-colored{
+    color: #f0bc2c;
+}
+.nav-cardapio .nav-link.active,
+#fale-conosco button{
+    background-color: #f0bc2c;
+    color: #fff;
+}
+.nav-cardapio .nav-link:hover{
+/*hover é quando ele esá em atenção na página, ou seja, quando o mouse está sobre ele, originalmente ele fica azul, no entanto queremos que ele continue laranja;*/
+color: #f0bc2c;
+}
+.social-links li{
+list-style: none;/*remove a cor azul dos links*/
+display: inline;/*faz com que os elementos fiquem um ao lado do outro*/
+}
+.social-links a{
+    text-decoration: none; /*remove o pontinho azul ao lado dos icones*/
+}
+@media (max-width:767px)/*esta é a visão do celular*/{
+    .carousel-item img{}
+}
+.text-colored-color{
+    color: #e15f41;
+}
+#cardapio{
+    display: block;
+}

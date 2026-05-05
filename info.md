@@ -1,0 +1,6 @@
+```javascript
+//iremos construir uma estrutura de um site restaurante com carousel de imagens, lém do nome do site, teremos o menu e esse menu irá destacar a sessão em que estamos, então quando entramos no site estamos na sessão sobre o restaurante  e descendo um pouco mais teremos a descrição sobre o restaurante e o seu espaço;
+//um pouco mais em baixo teremos uma sessão sobre os eventos ("para todas as oocasiões")
+//mais em baixo teremos um menu lateral ao lado esquerdo do layout que refere-se a basicamente a parte do nosso layout que fala sobre cardapio em que por meio do menu lateral você consegue atuaizar a página de cardapios em relação ao que vocÊ precisa, variando entre bebidas alcolicas e não alcolicas;
+//e na parte inferior de  todo esse layout teremos o formulario/````
+//o legal desse projeto se não estivermos utilizando 100% do bootstrap,será pelo menos entre 85% a 90%, ou seja é muito bom para que você se aperfeicoe no bootstrap, utilizando o css apenas para utilizações basicas;
